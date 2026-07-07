@@ -1,0 +1,10 @@
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-Bcrypt==1.0.1
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+ibm-watson-machine-learning
+werkzeug==3.0.0

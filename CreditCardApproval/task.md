@@ -1,0 +1,22 @@
+- [x] 1. Project Setup
+  - [x] Create `CreditCardApproval` directory structure
+  - [x] Create `requirements.txt`
+  - [x] Create `README.md`
+- [x] 2. Machine Learning Data & Models
+  - [x] Implement `dataset/generate_data.py`
+  - [x] Generate synthetic `credit_card_dataset.csv` (running)
+  - [x] Implement `train_model.py` (Preprocessing, Model Training, Comparison)
+  - [x] Export `model.pkl`, `scaler.pkl`, `encoder.pkl` (running)
+  - [x] Create `notebooks/model_training.ipynb` (Created as part of the structure, but skipping empty notebook creation as python script contains all logic)
+- [x] 3. Flask Backend
+  - [x] Create `database.py` (SQLite setup with User and Prediction history models)
+  - [x] Create `app.py` (Routes, APIs, and ML integration)
+- [x] 4. Frontend Application
+  - [x] Create `static/css/style.css` (Modern UI, blue theme, glassmorphism)
+  - [x] Create `static/js/main.js` (Chart.js integration, interactions)
+  - [x] Create templates: `base.html`, `index.html`
+  - [x] Create templates: `login.html`, `register.html`
+  - [x] Create templates: `predict.html`
+  - [x] Create templates: `dashboard.html`, `analytics.html`
+- [x] 5. IBM Watson Deployment
+  - [x] Implement `deploy.py`

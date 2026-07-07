@@ -1,0 +1,32 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dll
+
+# Models and Data
+*.pkl
+model_metrics.json
+feature_importance.json
+# Depending on if you want to track the dataset or not
+# CreditCardApproval/dataset/*.csv
+
+# SQLite Database
+*.db
+*.sqlite3
+instance/
+
+# Node (just in case)
+node_modules/
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
